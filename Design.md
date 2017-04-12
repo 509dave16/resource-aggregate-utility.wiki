@@ -1,8 +1,8 @@
 # Approach Tasks
 - [X] Create GitHub project
-- [ ] Transfer all relevant design information from other sources to the Github projects wiki, etc...
+- [X] Transfer all relevant design information from other sources to the Github projects wiki, etc...
 - [ ] Setup project skeleton/scaffolding with todos and empty code file shells
-- [ ] Write Jest unit tests for the business logic, use challenge I/O
+- [ ] Write unit tests for the business logic, use challenge I/O
 - [ ] Get the business logic working first, which should not be UI dependent. Once all the tests pass
 - [ ] Write simple UI to consume the business logic
 - [ ] Polish UI to make it more appealing and usable(aka actionable)
@@ -19,8 +19,8 @@
   3. At the end of iteration, the **CRG** needs to be pushed onto the **RC**.
   4. Return the **RC**
 
-
-
-
 # Utility Function(s) Unit Tests(or cases)
-coming soon...
+1. Test that some `Person` resources are grouped
+2. Test that some `Person` resources are not grouped based on the natural ordering
+3. Test that `Place` resources are not grouped at all
+4. `TODO: Added more cases that are felt to be relevant as the implementation proceeds`
