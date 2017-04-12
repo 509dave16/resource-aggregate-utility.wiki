@@ -9,7 +9,18 @@
 - [ ] Work on getting it deployed to firebase
 
 # Utility Function(s) Specs
-coming soon...
+- **Aggregate Adjacent Resources** : 0-n resources must be grouped in place based on the order and their common type(if that type is requested to be aggregated)
+  1. Order the resource collection ASC/DESC based on the specified `order` attribute(s)
+  2. Iterate over the resource collection doing the following:
+     1. Keep track of the previously visited resource(aka **PVR**)
+     2. Use the **PVR** to determine if the currently visited resource(aka **CVR**) should be in the current resource group(aka **CRG**).
+        - `type` attribute(s) must be looked up in the filter specification(aka **FS**) that was passed into the function as a parameter. IF the type attribute spec(aka **TAS**) is in the **FS**, then if the **CRG** is `undefined` we go ahead and define a new **CRG**. ELSE rollup the **CVR** into the defined **CRG**.
+     3. If the **TAS** exists but differs from the **CRG**, then we need to reset the **CRG** to be the **CVR**. BUT first the the **CRG** needs to be pushed onto the result collection(aka **RC**)
+  3. At the end of iteration, the **CRG** needs to be pushed onto the **RC**.
+  4. Return the **RC**
+
+
+
 
 # Utility Function(s) Unit Tests(or cases)
 coming soon...
