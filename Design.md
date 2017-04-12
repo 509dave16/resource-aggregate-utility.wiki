@@ -1,5 +1,5 @@
 # Approach Tasks
-- [ ] Create GitHub project
+- [X] Create GitHub project
 - [ ] Transfer all relevant design information from other sources to the Github projects wiki, etc...
 - [ ] Setup project skeleton/scaffolding with todos and empty code file shells
 - [ ] Write Jest unit tests for the business logic, use challenge I/O
