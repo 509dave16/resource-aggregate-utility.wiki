@@ -84,12 +84,12 @@ const resources = [{
 - [X] 2 : Transfer all relevant design information from other sources to the Github projects wiki, etc...
 - [X] 4(P.S. took way to long re-using parts of another repo) : Setup project skeleton/scaffolding with todos and empty code file shells
 - [X] 2 : Write unit tests for the business logic, use challenge I/O
-- [ ] 5 : Get the business logic working first, which should not be UI dependent. Once all the tests pass.
+- [X] 6 : Get the business logic working first, which should not be UI dependent. Once all the tests pass.
 - [ ] Write simple UI to consume the business logic
 - [ ] Polish UI to make it more appealing and usable(aka actionable)
 - [ ] Work on getting it deployed to firebase
 
-# Utility Function(s) Specs
+# Utility Function(s) Specs(NOTE: this rough draft needs to be re-written)
 - **Aggregate Adjacent Resources** : 0-n resources must be grouped in place based on the order and their common type(if that type is requested to be aggregated)
   1. Order the resource collection ASC/DESC based on the specified `order` attribute(s)
   2. Iterate over the resource collection doing the following:
