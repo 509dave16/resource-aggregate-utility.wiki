@@ -34,7 +34,7 @@ This includes a list of all the packages as well as commands for adding them to 
 - **Global**
   - `firebase-tools` : Needed for deploying examples to firebase hosting.
   - `webpack-dev-server` : Needed for being able to utilize hot reloading, etc... during development
-  - `jest` : For some reason the local package install doesn't work on it's own 😠 ! Need to do run `jest` globally instead of `npm test`.
+  - `jest` : For some reason the local package install doesn't work on it's own 😠 ! Need to run `jest` globally instead of `npm test`.
 # Add Dependencies Commands
 - **Add Prod Dependencies**
 
