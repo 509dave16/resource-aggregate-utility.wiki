@@ -102,7 +102,9 @@ const resources = [{
   4. Return the **RC**
 
 # Utility Function(s) Unit Tests(or cases)
-1. Test that some `Person` resources are grouped
-2. Test that some `Person` resources are not grouped based on the natural ordering
-3. Test that `Place` resources are not grouped at all
-4. `TODO: Added more cases that are felt to be relevant as the implementation proceeds`
+- **Aggregate Adjacent Resources**
+  - Interface `aggregateAdjacentResources(resources, derivedAttrs, ?orderAttrSpec, ?typeAttrSpec)
+  1. Test that some `Person` resources are grouped
+  2. Test that some `Person` resources are not grouped based on the natural ordering
+  3. Test that `Place` resources are not grouped at all
+  4. `TODO: Added more cases that are felt to be relevant as the implementation proceeds`
