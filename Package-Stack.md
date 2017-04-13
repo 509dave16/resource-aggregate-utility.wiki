@@ -29,7 +29,7 @@ This includes a list of all the packages as well as commands for adding them to 
 
 - **Global**
   - `firebase-tools` : Needed for deploying examples to firebase hosting.
-
+  - `webpack-dev-server` : Needed for being able to utilize hot reloading, etc... during development
 # Add Dependencies Commands
 - **Add Prod Dependencies**
 
@@ -41,4 +41,4 @@ This includes a list of all the packages as well as commands for adding them to 
 
 - **Install Global Dependencies**
 
-`yarn global add firebase-tools`
+`yarn global add firebase-tools webpack-dev-server`
