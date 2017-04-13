@@ -88,8 +88,8 @@ const resources = [{
 - [X] 4 : Refactor Aggregate Adjacent Resource Function to accept a static Class after the resources parameters. This will make things hopefully a little more clear and re-usable.
 - [X] 1 : Migrate I/O data to it's own folder to be usable by both test and examples for that matter
 - [X] 2: Write simple UI to consume the business logic
-- [ ] Polish UI to make it more appealing and usable(aka actionable)
 - [ ] Work on getting it deployed to firebase
+- [ ] Polish UI to make it more appealing and usable(aka actionable)
 
 # Utility Function(s) Specs(NOTE: this rough draft needs to be re-written)
 - **Aggregate Adjacent Resources** : 0-n resources must be grouped in place based on the order and their common type(if that type is requested to be aggregated)
