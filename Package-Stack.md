@@ -3,8 +3,9 @@ This includes a list of all the packages as well as commands for adding them to 
 
 # Package List
 - **Prod**
-  - `react` : Needed for implementing the `examples` of how to use this package
+  - `react` : Needed for implementing the `examples` of this package
   - `react-dom` : Same reason as `react`
+  - `react-treeview` : Same reason as `react`
 - **Dev**
   - `autoprefixer` : Sames as `react`, but specifically for CSS Browser Vendor Prefixes
   - `babel-core` : 
@@ -12,6 +13,7 @@ This includes a list of all the packages as well as commands for adding them to 
   - `babel-plugin-transform-runtime` : 
   - `babel-preset-es2015` : 
   - `babel-preset-react` : 
+  - `babel-root-slash-import` : Allows for us to to absolute imports which is must for easier to follow and read import statements.
   - `bootstrap-loader` : 
   - `bootstrap-sass` : 
   - `css-loader` :
@@ -37,11 +39,11 @@ This includes a list of all the packages as well as commands for adding them to 
 # Add Dependencies Commands
 - **Add Prod Dependencies**
 
-`yarn add react react-dom`
+`yarn add react react-dom react-treeview`
 
 - **Add Dev Dependencies**
 
-`yarn add --dev autoprefixer babel-core  babel-loader  babel-plugin-transform-runtime babel-preset-es2015  babel-preset-react  bootstrap-loader  bootstrap-sass  css-loader file-loader  jest  jquery  node-sass  postcss-loader resolve-url-loader  sass-loader  style-loader  svg-sprite-loader  url-loader  webpack  webpack-browsersync webpack-dev-middleware webpack-hot-middleware`
+`yarn add --dev autoprefixer babel-core  babel-loader  babel-plugin-transform-runtime babel-preset-es2015  babel-preset-react  babel-root-slash-import  bootstrap-loader  bootstrap-sass  css-loader file-loader  jest  jquery  node-sass  postcss-loader resolve-url-loader  sass-loader  style-loader  svg-sprite-loader  url-loader  webpack  webpack-browsersync webpack-dev-middleware webpack-hot-middleware`
 
 - **Install Global Dependencies**
 
