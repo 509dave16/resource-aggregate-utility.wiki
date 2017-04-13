@@ -8,7 +8,7 @@
 - [X] 2 : Think of and write up approach tasks, function specs, and function unit tests for the design
 - [X] 1 : Create GitHub project
 - [X] 2 : Transfer all relevant design information from other sources to the Github projects wiki, etc...
-- [ ] Setup project skeleton/scaffolding with todos and empty code file shells
+- [ ] 2 : Setup project skeleton/scaffolding with todos and empty code file shells
 - [ ] Write unit tests for the business logic, use challenge I/O
 - [ ] Get the business logic working first, which should not be UI dependent. Once all the tests pass
 - [ ] Write simple UI to consume the business logic
