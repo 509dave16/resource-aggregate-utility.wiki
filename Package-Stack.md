@@ -10,6 +10,7 @@ This includes a list of all the packages as well as commands for adding them to 
   - `babel-core` : 
   - `babel-loader` : 
   - `babel-plugin-transform-runtime` : 
+  - `babel-preset-es2015` : 
   - `babel-preset-react` : 
   - `bootstrap-loader` : 
   - `bootstrap-sass` : 
@@ -19,6 +20,7 @@ This includes a list of all the packages as well as commands for adding them to 
   - `node-sass` : 
   - `postcss-loader` :
   - `resolve-url-loader` : 
+  - `sass-loader` : 
   - `style-loader` : 
   - `svg-sprite-loader` : 
   - `url-loader` : 
@@ -26,6 +28,7 @@ This includes a list of all the packages as well as commands for adding them to 
   - `webpack-browsersync` :
   - `webpack-dev-middleware` :
   - `webpack-hot-middleware` : 
+
 
 - **Global**
   - `firebase-tools` : Needed for deploying examples to firebase hosting.
@@ -37,7 +40,7 @@ This includes a list of all the packages as well as commands for adding them to 
 
 - **Add Dev Dependencies**
 
-`yarn add --dev autoprefixer babel-core  babel-loader  babel-plugin-transform-runtime  babel-preset-react  bootstrap-loader  bootstrap-sass  css-loader file-loader  jquery  node-sass  postcss-loader resolve-url-loader  style-loader  svg-sprite-loader  url-loader  webpack  webpack-browsersync webpack-dev-middleware webpack-hot-middleware`
+`yarn add --dev autoprefixer babel-core  babel-loader  babel-plugin-transform-runtime babel-preset-es2015  babel-preset-react  bootstrap-loader  bootstrap-sass  css-loader file-loader  jquery  node-sass  postcss-loader resolve-url-loader  sass-loader  style-loader  svg-sprite-loader  url-loader  webpack  webpack-browsersync webpack-dev-middleware webpack-hot-middleware`
 
 - **Install Global Dependencies**
 
