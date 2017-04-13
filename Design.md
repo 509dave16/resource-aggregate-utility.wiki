@@ -87,7 +87,7 @@ const resources = [{
 - [X] 6 : Get the business logic working first, which should not be UI dependent. Once all the tests pass.
 - [X] 4 : Refactor Aggregate Adjacent Resource Function to accept a static Class after the resources parameters. This will make things hopefully a little more clear and re-usable.
 - [X] 1 : Migrate I/O data to it's own folder to be usable by both test and examples for that matter
-- [ ] 2: Write simple UI to consume the business logic
+- [X] 2: Write simple UI to consume the business logic
 - [ ] Polish UI to make it more appealing and usable(aka actionable)
 - [ ] Work on getting it deployed to firebase
 
