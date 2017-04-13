@@ -85,7 +85,7 @@ const resources = [{
 - [X] 4(P.S. took way to long re-using parts of another repo) : Setup project skeleton/scaffolding with todos and empty code file shells
 - [X] 2 : Write unit tests for the business logic, use challenge I/O
 - [X] 6 : Get the business logic working first, which should not be UI dependent. Once all the tests pass.
-- [ ] 2 : Refactor Aggregate Adjacent Resource Function to accept a static Class after the resources parameters. This will make things hopefully a little more clear and re-usable.
+- [ ] 3 : Refactor Aggregate Adjacent Resource Function to accept a static Class after the resources parameters. This will make things hopefully a little more clear and re-usable.
 - [ ] Migrate I/O data to it's own folder to be usable by both test and examples for that matter
 - [ ] Write simple UI to consume the business logic
 - [ ] Polish UI to make it more appealing and usable(aka actionable)
