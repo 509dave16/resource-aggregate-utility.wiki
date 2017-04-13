@@ -83,8 +83,8 @@ const resources = [{
 - [X] 1 : Create GitHub project
 - [X] 2 : Transfer all relevant design information from other sources to the Github projects wiki, etc...
 - [X] 4(P.S. took way to long re-using parts of another repo) : Setup project skeleton/scaffolding with todos and empty code file shells
-- [ ] 2 : Write unit tests for the business logic, use challenge I/O
-- [ ] Get the business logic working first, which should not be UI dependent. Once all the tests pass
+- [X] 2 : Write unit tests for the business logic, use challenge I/O
+- [ ] Get the business logic working first, which should not be UI dependent. Once all the tests pass.
 - [ ] Write simple UI to consume the business logic
 - [ ] Polish UI to make it more appealing and usable(aka actionable)
 - [ ] Work on getting it deployed to firebase
