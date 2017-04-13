@@ -36,8 +36,8 @@ const resources = [{
       }
     ];
 ```
-Output:
-```
+- Output:
+```javascript
 [
   {
     "type": "Person",
