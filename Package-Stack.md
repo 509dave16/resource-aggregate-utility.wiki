@@ -15,7 +15,8 @@ This includes a list of all the packages as well as commands for adding them to 
   - `bootstrap-loader` : 
   - `bootstrap-sass` : 
   - `css-loader` :
-  - `file-loader` : 
+  - `file-loader` :
+  - `jest` : Used for assertion and snapshot testing 
   - `jquery` : 
   - `node-sass` : 
   - `postcss-loader` :
@@ -40,7 +41,7 @@ This includes a list of all the packages as well as commands for adding them to 
 
 - **Add Dev Dependencies**
 
-`yarn add --dev autoprefixer babel-core  babel-loader  babel-plugin-transform-runtime babel-preset-es2015  babel-preset-react  bootstrap-loader  bootstrap-sass  css-loader file-loader  jquery  node-sass  postcss-loader resolve-url-loader  sass-loader  style-loader  svg-sprite-loader  url-loader  webpack  webpack-browsersync webpack-dev-middleware webpack-hot-middleware`
+`yarn add --dev autoprefixer babel-core  babel-loader  babel-plugin-transform-runtime babel-preset-es2015  babel-preset-react  bootstrap-loader  bootstrap-sass  css-loader file-loader  jest  jquery  node-sass  postcss-loader resolve-url-loader  sass-loader  style-loader  svg-sprite-loader  url-loader  webpack  webpack-browsersync webpack-dev-middleware webpack-hot-middleware`
 
 - **Install Global Dependencies**
 
