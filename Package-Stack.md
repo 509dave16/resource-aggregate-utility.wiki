@@ -30,11 +30,10 @@ This includes a list of all the packages as well as commands for adding them to 
   - `webpack-dev-middleware` :
   - `webpack-hot-middleware` : 
 
-
 - **Global**
   - `firebase-tools` : Needed for deploying examples to firebase hosting.
   - `webpack-dev-server` : Needed for being able to utilize hot reloading, etc... during development
-  - `jest` : For some reason the local package install doesn't work on it's own 😠 ! Need to run `jest` globally instead of `npm test`.
+
 # Add Dependencies Commands
 - **Add Prod Dependencies**
 
@@ -46,4 +45,4 @@ This includes a list of all the packages as well as commands for adding them to 
 
 - **Install Global Dependencies**
 
-`yarn global add firebase-tools jest webpack-dev-server`
+`yarn global add firebase-tools webpack-dev-server`
