@@ -3,7 +3,81 @@
 - Place is NOT suppose to be aggregated, BUT we are going to be implement the function with a filter specification to allow for different types to be specified such that we don’t shoot ourselves in the foot when we submit the project. And we will make clear what we thought and how it can be rectified with the filter option in the usage of the example.
 - Type and Order are the keys to the kingdom. Name is almost irrelevant as it does not have an impact on the business rules. It’s simply used as a part of deriving the aggregate data. That’s it.
 - This is meant to be a testable and flexible function. We will write test(s) for it.
-
+- Input:
+```javascript
+const resources = [{
+        type: 'Person',
+        order: 1,
+        name: 'Brian',
+      }, {
+        type: 'Place',
+        order: 2,
+        name: 'Ohio',
+      }, {
+        type: 'Place',
+        order: 12,
+        name: 'Ohio',
+      }, {
+        type: 'Person',
+        order: 14,
+        name: 'Sarah',
+`      },  {
+        type: 'Person',
+        order: 199,
+        name: 'Sam',
+      }, {
+        type: 'Person',
+        order: 19,
+        name: 'Eric',
+      }, {
+        type: 'Place',
+        order: 20,
+        name: 'Home',
+      }
+    ];
+```
+Output:
+```
+[
+  {
+    "type": "Person",
+    "order": 1,
+    "people": [
+      "Brian"
+    ]
+  },
+  {
+    "type": "Place",
+    "order": 2,
+    "name": "Ohio"
+  },
+  {
+    "type": "Place",
+    "order": 12,
+    "name": "Ohio"
+  },
+  {
+    "type": "Person",
+    "order": 19,
+    "people": [
+      "Sarah",
+      "Eric"
+    ]
+  },
+  {
+    "type": "Place",
+    "order": 20,
+    "name": "Home"
+  },
+  {
+    "type": "Person",
+    "order": 199,
+    "people": [
+      "Sam"
+    ]
+  }
+]
+```
 # Approach Tasks(numbers indicate pomodoro units)
 - [X] 2 : Think of and write up approach tasks, function specs, and function unit tests for the design
 - [X] 1 : Create GitHub project
