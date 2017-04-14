@@ -1,6 +1,6 @@
 # Notes
 - Person is the only resource type that is adjacent aggregated
-- Place is NOT suppose to be aggregated, BUT we are going to be implement the function with a filter specification to allow for different types to be specified such that we don’t shoot ourselves in the foot when we submit the project. And we will make clear what we thought and how it can be rectified with the filter option in the usage of the example.
+- Place is NOT suppose to be aggregated, BUT we are going to be implementing the function with a required types specification to allow for different types to be specified such that we don’t shoot ourselves in the foot when we submit the project. And we will make clear what we thought and how it can be rectified with the required types option of the strategy in the usage of the example.
 - Type and Order are the keys to the kingdom. Name is almost irrelevant as it does not have an impact on the business rules. It’s simply used as a part of deriving the aggregate data. That’s it.
 - This is meant to be a testable and flexible function. We will write test(s) for it.
 - Input:
@@ -88,25 +88,24 @@ const resources = [{
 - [X] 4 : Refactor Aggregate Adjacent Resource Function to accept a static Class after the resources parameters. This will make things hopefully a little more clear and re-usable.
 - [X] 1 : Migrate I/O data to it's own folder to be usable by both test and examples for that matter
 - [X] 2: Write simple UI to consume the business logic
-- [X] Work on getting it deployed to firebase
-- [X] Polish UI to make it more appealing and usable(aka actionable)
+- [X] 1: Work on getting it deployed to firebase
+- [X] 2: Polish UI to make it more appealing and usable(aka actionable)
 
-# Utility Function(s) Specs(NOTE: this rough draft needs to be re-written)
-- **Aggregate Adjacent Resources** : 0-n resources must be grouped in place based on the order and their common type(if that type is requested to be aggregated)
-  1. Order the resource collection ASC/DESC based on the specified `order` attribute(s)
+# Utility Function(s) Specs
+- **Aggregate Adjacent Resources** : 0-n resources must be grouped in place based on there asc order and there common type(if that type is requested to be aggregated).
+  1. Order the resource collection ascending
   2. Iterate over the resource collection doing the following:
-     1. Keep track of the previously visited resource(aka **PVR**)
-     2. Keep track of the the max resource order(aka **MRO**)
-     3. Use the **PVR** to determine if the currently visited resource(aka **CVR**) should be in the current resource group(aka **CRG**).
-        - `type` attribute(s) must be looked up in the filter specification(aka **FS**) that was passed into the function as a parameter. IF the type attribute spec(aka **TAS**) is in the **FS**, then if the **CRG** is `undefined` we go ahead and define a new **CRG**. ELSE rollup the **CVR** into the defined **CRG**. Also need to update the **MRO**.
-     4. If the **TAS** exists but differs from the **CRG**, then we need to reset the **CRG** to be the **CVR**. Also need to put the **MRO** on the **CRG** before it's reset in addition to the **CRG** being pushed onto the result collection(aka **RC**)
-  3. At the end of iteration, the **CRG** needs to be pushed onto the **RC**.
-  4. Return the **RC**
+     1. **Resource Is Not Of A Required Type** - This resource(like one of type `Place`) is not going to be be grouped so it does not need to be tracked. However this means that the currently grouped resources need to be stored away and the collection reset. Then also store the current resource as is.
+     2. **Current Resource Type Differs From Previous** - A previous resource grouping needs to be stored as an aggregate resource since the current valid resource is of a different type. Then start a new grouping with the valid resource
+     3. **Current resource is first valid or a successive valid of the same Type** - We can go ahead and append on the current resource to the resource grouping. And save the current resource as the previous resource.
+     4. At end of loop body, derive previous type and order if the previous resource is set, which is not the case if the last resource was not a required type
+  4. Before function is left we need to attempt create and store an aggregate resource for the last resource grouping    
 
 # Utility Function(s) Unit Tests(or cases)
 - **Aggregate Adjacent Resources**
-  - Interface `aggregateAdjacentResources(resources, derivedAttrs, ?orderAttrSpec, ?typeAttrSpec)
-  1. Test that some `Person` resources are grouped
-  2. Test that some `Person` resources are not grouped based on the natural ordering
-  3. Test that `Place` resources are not grouped at all
-  4. `TODO: Added more cases that are felt to be relevant as the implementation proceeds`
+  - Interface: `aggregateAdjacentResources(resources, strategy)`
+  - The following three test cases should all be covered by the default I/O data that's provided
+    1. Test that some `Person` resources are grouped
+    2. Test that some `Person` resources are not grouped based on the natural ordering
+    3. Test that `Place` resources are not grouped at all
+  - Added more cases that are felt to be relevant as the implementation proceeds
