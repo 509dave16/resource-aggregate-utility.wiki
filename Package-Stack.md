@@ -16,12 +16,12 @@ This includes a list of all the packages as well as commands for adding them to 
   - `babel-root-slash-import` : Allows for us to to absolute imports which is must for easier to follow and read import statements.
   - `bootstrap-loader` : 
   - `bootstrap-sass` : 
-  - `css-loader` :
+  - `css-loader` : **NOTE** need to investigate how this needs to be configured in Webpack. Was utterly broken.
   - `file-loader` :
   - `jest` : Used for assertion and snapshot testing 
   - `jquery` : 
   - `node-sass` : 
-  - `postcss-loader` :
+  - `postcss-loader` : **NOTE** need to investigate how this needs to be configured in Webpack. Was utterly broken.
   - `resolve-url-loader` : 
   - `sass-loader` : 
   - `style-loader` : 
@@ -30,7 +30,7 @@ This includes a list of all the packages as well as commands for adding them to 
   - `webpack` : 
   - `webpack-browsersync` :
   - `webpack-dev-middleware` :
-  - `webpack-hot-middleware` : 
+  - `webpack-hot-middleware` : **NOTE** need to investigate how this needs to be configured in Webpack. Was not doing anything.
 
 - **Global**
   - `firebase-tools` : Needed for deploying examples to firebase hosting.
