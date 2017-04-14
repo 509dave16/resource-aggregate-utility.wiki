@@ -37,6 +37,8 @@ This includes a list of all the packages as well as commands for adding them to 
   - `webpack-dev-server` : Needed for being able to utilize hot reloading, etc... during development
 
 # Add Dependencies Commands
+Useful for being able to update packages to the latest `major` version by removing the package(s) from the package.json specification and then running one or all of these commands.
+
 - **Add Prod Dependencies**
 
 `yarn add react react-dom react-treeview`
